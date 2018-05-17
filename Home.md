@@ -7,7 +7,7 @@ Below tables contain Python equivalent of a Q command. If you don't find somethi
 | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` |
 | **boolean constants** | `1b` `0b` | `True` `False` | | |
-| **type symbol** | ```foo`bar`` | not supported | Python enum support by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. |
+| **type symbol** | `` ` `` | not supported | `` `foo`bar`` | | Python enum support by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. |
 | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" |
 
 
