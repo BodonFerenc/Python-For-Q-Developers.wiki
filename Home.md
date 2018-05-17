@@ -3,7 +3,7 @@ Welcome to the Python-For-Q-Developers wiki!
 Python equivalent of a Q command
 
 # Basics
-| command | Q | P | Q example | Python example | comment |
+| command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
 | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
