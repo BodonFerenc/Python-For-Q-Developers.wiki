@@ -1,6 +1,6 @@
 Welcome to the Python-For-Q-Developers wiki!
 
-Below tables contain Python equivalent of a Q command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` both in Python and Q.
+Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` both in Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
 
 # Basics
 | command | Q | Python | Q example | Python example | comment |
