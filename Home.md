@@ -12,10 +12,12 @@ Below tables contain Python equivalent of a Q command. If you don't find somethi
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
 | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
-| creating list of numbers | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
+| creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | creating **dictionary** | `!` | `{ }` | ``m: `a`b`c!3 1 2`` | `m = {"a": 3, "b": 1, "c": 2}` | |
 | creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
 
 # List operations
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
+| *append* | `,:` | `append` | `l,: 3` | `l.append(3)` | |
+| *extend* | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
