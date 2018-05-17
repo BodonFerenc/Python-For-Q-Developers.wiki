@@ -6,7 +6,7 @@ Python equivalent of a Q command
 | command | Q | Python | Q example | Python example |
 | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` |
-| **boolean constants ** | `1b` `0b` | `True` `False` | | |
+| **boolean constants** | `1b` `0b` | `True` `False` | | |
 
 # Basic datastructures
 | command | Q | Python | Q example | Python example | comment |
