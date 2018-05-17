@@ -1,6 +1,6 @@
 Welcome to the Python-For-Q-Developers wiki!
 
-Python equivalent of a Q command
+Below tables contain Python equivalent of a Q command. If you don't find something then probably there is no syntactic difference, for example indexing a list is `l[i]` both in Python and Q.
 
 # Basics
 | command | Q | Python | Q example | Python example |
@@ -15,3 +15,7 @@ Python equivalent of a Q command
 | creating list of numbers | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | creating **dictionary** | `!` | `{ }` | ``m: `a`b`c!3 1 2`` | `m = {"a": 3, "b": 1, "c": 2}` | |
 | creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
+
+# List operations
+| command | Q | Python | Q example | Python example | comment |
+| --- | --- | --- | --- | --- | --- |
