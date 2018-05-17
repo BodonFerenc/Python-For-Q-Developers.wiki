@@ -19,5 +19,5 @@ Below tables contain Python equivalent of a Q command. If you don't find somethi
 # List operations
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
-| *append* | `,:` | `append` | `l,: 3` | `l.append(3)` | |
-| *extend* | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
+| **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
+| **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
