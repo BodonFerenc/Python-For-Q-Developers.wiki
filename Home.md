@@ -7,7 +7,7 @@ Below tables contain Python equivalent of a Q command. If you don't find somethi
 | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` |
 | **boolean constants** | `1b` `0b` | `True` `False` | | |
-| **tuples** | does not exist | exists | | |
+| **tuples** | does not exist | exists | | 3, 1.0, "hello" |
 
 # Basic datastructures
 | command | Q | Python | Q example | Python example | comment |
