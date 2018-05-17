@@ -1,13 +1,15 @@
 Welcome to the Python-For-Q-Developers wiki!
 
-Below tables contain Python equivalent of a Q command. If you don't find something then probably there is no syntactic difference, for example indexing a list is `l[i]` both in Python and Q.
+Below tables contain Python equivalent of a Q command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` both in Python and Q.
 
 # Basics
 | command | Q | Python | Q example | Python example |
 | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` |
 | **boolean constants** | `1b` `0b` | `True` `False` | | |
-| **tuples** | does not exist | comma is the separator | | 3, 1.0, "hello" |
+| **type symbol** | ```foo`bar`` | not supported | Python enum support by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. |
+| **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" |
+
 
 # Basic datastructures
 | command | Q | Python | Q example | Python example | comment |
