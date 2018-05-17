@@ -7,7 +7,7 @@ Below tables contain Python equivalent of a Q command. If you don't find somethi
 | --- | --- | --- | --- | --- | --- |
 | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
 | **boolean constants** | `1b` `0b` | `True` `False` | | | |
-| **type symbol** | `` ` `` | not supported | `` `foo`bar`` | | Python enum support by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. |
+| **type symbol** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
 | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
 
 
