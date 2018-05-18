@@ -15,6 +15,7 @@ Notation:
 | &#x1F499;&#x1F499; | **type symbol** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
 | &#x1F49B; | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
 | | **tables** | `([] )` | [DataFrame](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) in library [pandas](https://pandas.pydata.org/) | `([] col1: 1 2; col2: 3 4)` | `pd.DataFrame( {'col1': [1, 2], 'col2': [3, 4]})` | In Q data structure table is part of the language |
+| &#x1F49B; &#x1F49B; | Class | not supported | Class | | `class ClassName: ...` | |
 
 ## Operators
 | | command | Q | Python | Q example | Python example | comment |
