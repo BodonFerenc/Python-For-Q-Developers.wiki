@@ -1,8 +1,13 @@
-Welcome to the Python-For-Q-Developers wiki!
+# Welcome to the Python-For-Q-Developers wiki!
 
 Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` in both Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
 
-# Basics
+
+Notation:
+
+&#x1F499;: Q is better, &#x1F49B;: Python is better
+
+## Basics
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
@@ -11,7 +16,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | &#x1F49B; | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
 | | **tables** | `([] )` | [DataFrame](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) in library [pandas](https://pandas.pydata.org/) | `([] col1: 1 2; col2: 3 4)` | `pd.DataFrame( {'col1': [1, 2], 'col2': [3, 4]})` | In Q data structure table is part of the language |
 
-# Operators
+## Operators
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **comparison** | `=` | `==` | `3 = 5` | `3 == 5` | |
@@ -19,7 +24,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | | **length of list/dictionary/table** | `count` | `len` | `count l` | `len(l)` | |
 | &#x1F499; | **applying monadic function on a list** | `each` | `map` | `f each l` | `map(f, l)` | You can omit keyword *each* in Q if `f` handles lists as input (most built in functions like `neg`, `log`, etc.) for example `log li` works fine. Python is not that flexible, try `math.log(li)` |
 
-# Lists
+## Lists
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
 | | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
@@ -30,14 +35,14 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
 | &#x1F499; | **indexing by list** | same as index by number | workaround with for loop | l[0 3 9] | [l[i] for i in [0, 3, 9]]] | Q is more elegant and requires less typing. Class [array](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.array.html) in [Numpy](http://www.numpy.org/) also supports indexing by list |
 
-# Dictionaries
+## Dictionaries
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | creating **dictionary** | `!` | `{ }` | ``m: `a`b`c!3 1 2`` | `m = {"a": 3, "b": 1, "c": 2}` | |
 | &#x1F499; | creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
 | &#x1F499; | **sort dictionary by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc m` | `sorted(m.items(), key=operator.itemgetter(1))` | |
 
-# Tables
+## Tables
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **first _n_ rows of a table** | `#` | `head` | `15#t` | `t.head(15)` | |
