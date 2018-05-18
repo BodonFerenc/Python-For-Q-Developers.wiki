@@ -33,9 +33,9 @@ Notation:
 | | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing | 
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
-| &#x1F499; | **unique values** | `distinct` | manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) | `distinct l` | `list(set(l))` | |
-| &#x1F499; | **intersection** | `inter` | manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) | `l1 inter l2` | `list(set(l1) & set(l2))` or `set(l1).intersection(l2)` |
-| &#x1F499; | **union** | `union` | manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) | `l1 union l2`| `list(set(l1) \| set(l2))` or `set(l1).union(l2)` |
+| &#x1F499; | **unique values** | `distinct` <td rowspan=3> manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) </td> | `distinct l` | `list(set(l))` | 
+| &#x1F499; | **intersection** | `inter` | `l1 inter l2` | `list(set(l1) & set(l2))` or `set(l1).intersection(l2)` |
+| &#x1F499; | **union** | `union` | `l1 union l2`| `list(set(l1) \| set(l2))` or `set(l1).union(l2)` |
 | | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
 | &#x1F499; | **indexing by list** | same as index by number | workaround with for loop | l[0 3 9] | [l[i] for i in [0, 3, 9]]] | Q is more elegant and requires less typing. Class [array](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.array.html) in [Numpy](http://www.numpy.org/) also supports indexing by list |
 
