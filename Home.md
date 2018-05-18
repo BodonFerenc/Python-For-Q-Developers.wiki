@@ -34,6 +34,7 @@ Notation:
 | | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing | 
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
+| &#x1F49B; | **insert into middle** | achieved by three operators: `#`, `,`, and `_` | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
 | &#x1F499; | **unique values** | `distinct` <td rowspan=3> manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) </td> | `distinct l` | `list(set(l))` | 
 | &#x1F499; | **intersection** | `inter` | `l1 inter l2` | `list(set(l1) & set(l2))` or `set(l1).intersection(l2)` |
 | &#x1F499; | **union** | `union` | `l1 union l2`| `list(set(l1) \| set(l2))` or `set(l1).union(l2)` |
