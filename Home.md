@@ -24,6 +24,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | --- | --- | --- | --- | --- | --- |
 | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
 | creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
+| list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing | 
 | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
