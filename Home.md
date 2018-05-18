@@ -35,8 +35,9 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
 | **sort dictionary by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc m` | `sorted(m.items(), key=operator.itemgetter(1))` | |
 
-#Tables
+# Tables
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
 | **first _n_ rows of a table** | `#` | `head` | `15#t` | `t.head(15)` | |
 | **last _n_ rows of a table** | `#` | `tail` | `-3#t` | `t.tail(3)` | |
+
