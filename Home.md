@@ -28,7 +28,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | **length** | `count` | `len` | `count l` | `len(l)` | |
 | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
-| **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
+| **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
 
 # dictionaries
