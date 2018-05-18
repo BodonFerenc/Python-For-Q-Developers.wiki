@@ -24,7 +24,6 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | --- | --- | --- | --- | --- | --- |
 | **comparison** | `=` | `==` | `3 = 5` | `3 == 5` | |
 | **integer division** | `div` | `/` | `7 div 5` | `7 / 5` | |
-| **length of a list** | `count` | `len` | `count l` | `len(l)` | |
 | **first _n_ rows of a table** | `#` | `head` | `15#t` | `t.head(15)` | |
 | **last _n_ rows of a table** | `#` | `tail` | `-3#t` | `t.tail(3)` | |
 | **sort dictionary by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc m` | `sorted(m.items(), key=operator.itemgetter(1))` | |
@@ -33,5 +32,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 # List operations
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
+| **length** | `count` | `len` | `count l` | `len(l)` | |
 | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
+| **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l.[:15]` `l[-3:]` | |
