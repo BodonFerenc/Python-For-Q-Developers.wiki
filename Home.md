@@ -1,6 +1,6 @@
 # Welcome to the Python-For-Q-Developers wiki!
 
-Below tables contain [Python](https://www.python.org/) equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` in both Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
+Below tables contain [Python](https://www.python.org/) (including libraries [Numpy](http://www.numpy.org/) and [pandas](https://pandas.pydata.org/)) equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` in both Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
 
 
 Notation:
