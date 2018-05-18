@@ -11,15 +11,6 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
 | **tables** | `([] )` | [DataFrame](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) in library [pandas](https://pandas.pydata.org/) | `([] col1: 1 2; col2: 3 4)` | `pd.DataFrame( {'col1': [1, 2], 'col2': [3, 4]})` | In Q data structure table is part of the language |
 
-
-# Basic datastructures
-| command | Q | Python | Q example | Python example | comment |
-| --- | --- | --- | --- | --- | --- |
-| creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
-| creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
-| creating **dictionary** | `!` | `{ }` | ``m: `a`b`c!3 1 2`` | `m = {"a": 3, "b": 1, "c": 2}` | |
-| creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
-
 # Operators
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
@@ -30,10 +21,18 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | **sort dictionary by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc m` | `sorted(m.items(), key=operator.itemgetter(1))` | |
 | **applying monadic function on a list** | `each` | `map` | `f each l` | `map(f, l)` | You can omit keyword *each* in Q if `f` handles lists as input (most built in functions like `neg`, `log`, etc.) for example `log li` works fine. Python is not that flexible, try `math.log(li)` |
 
-# List operations
+# Lists
 | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- |
+| creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
+| creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | **length** | `count` | `len` | `count l` | `len(l)` | |
 | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polimorphism better |
 | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
+
+# dictionaries
+| command | Q | Python | Q example | Python example | comment |
+| --- | --- | --- | --- | --- | --- |
+| creating **dictionary** | `!` | `{ }` | ``m: `a`b`c!3 1 2`` | `m = {"a": 3, "b": 1, "c": 2}` | |
+| creating **dictionary** from two lists | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
