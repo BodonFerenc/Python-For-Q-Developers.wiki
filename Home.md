@@ -32,6 +32,7 @@ Notation:
 | | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
 | &#x1F499; | creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing | 
+| &#x1F499; | first/last element of a list as monadic function | `first`/`last` | not supported | `first l` | | |
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | &#x1F49B; | **insert into middle** | achieved by three operators: `#`, `,`, and `_` | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
