@@ -28,6 +28,7 @@ Below tables contain Python equivalent of a [Q](https://en.wikipedia.org/wiki/Q_
 | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
+| **indexing by list** | same as index by number | workaround with for loop | l[0 3 9] | [l[i] for i in [0, 3, 9]]] | Q is more elegant and requires less typing. Class [array](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.array.html) in [Numpy](http://www.numpy.org/) also supports indexing by list |
 
 # Dictionaries
 | command | Q | Python | Q example | Python example | comment |
