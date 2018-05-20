@@ -33,6 +33,7 @@ Notation:
 | &#x1F499; | creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing |
 | | find first | `?` | `index` | `3 ? l` | `l.index(3)` | |
+| &#x1F499; | find all | `=` `where` | where 3 = l | [i for i, x in enumerate(l) if x == "3] | |
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | &#x1F49B; | **insert into middle** | achieved by three operators: `#` `,` and `_` | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
