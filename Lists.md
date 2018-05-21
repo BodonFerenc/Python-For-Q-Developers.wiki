@@ -9,7 +9,7 @@
 | &#x1F49B; | list of generated ints between | `til` `+` `-` | `3 + til 7-3` | `list(range(3,7))` | |
 | &#x1F49B; | list of generated ints with steps | `til` `+` `-` `*` `div` | `4 + 2 * til (10 - 4) div 2` | `list(range(4,10, 2))` |
 
-#Modification
+# Modification
 
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
@@ -20,7 +20,7 @@
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | l: l except 3| l.remove(3) | | 
 | &#x1F499; | remove multiple values | | l1: l1 except l2 | | | 
 
-#Looking up
+# Looking up
 
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
