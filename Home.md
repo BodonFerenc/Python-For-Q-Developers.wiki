@@ -34,7 +34,8 @@ Notation:
 | ---| --- | --- | --- | --- | --- | --- |
 | | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
 | &#x1F499; | creating **list of numbers** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
-| | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing |
+| &#x1F49B; | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing |
+| list of generated ints | `til` | `range` and `list` | `til 3 | list(range(3)) | |
 | | find first | `?` | `index` | `3 ? l` | `l.index(3)` | |
 | &#x1F499; | find all | `=` `where` | | `where 3 = l` | `[i for i, x in enumerate(l) if x == "3]` | |
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
