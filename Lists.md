@@ -2,9 +2,9 @@
 
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
-| | creating **general list** | `( )` with separator `;` | `[ ]` with separator `,` | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
-| &#x1F499; | creating **homogenious list** | whitespace is the separator | `[ ]` with separator `,` | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
-| &#x1F49B; | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need to use `enlist` is confusing |
+| | creating **general list** | `( )` with separator `;` <td rowspan=2> `[ ]` with separator `,` </td> | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
+| &#x1F499; | creating **homogenious list** | whitespace is the separator | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
+| &#x1F49B; | list of a single item | keyword `enlist` | no special treatment | enlist 3 | [3] | Need of using `enlist` is confusing |
 | list of generated ints | `til` | `range` and `list` | `til 3 | list(range(3)) | |
 
 #Modification
