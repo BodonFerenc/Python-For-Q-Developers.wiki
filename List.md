@@ -27,8 +27,7 @@
 | ---| --- | --- | --- | --- | --- | --- |
 | | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
 | <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
-| | `desc` | `desc l` | `sorted(l, reverse=True)` | |
-
+| &#x1F499; | `desc` | `desc l` | `sorted(l, reverse=True)` | 
 
 
 # Look up
