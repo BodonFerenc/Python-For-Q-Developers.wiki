@@ -35,8 +35,9 @@
 
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
-| | find first | `?` | `index` | `3 ? l` | `l.index(3)` | |
-| &#x1F499; | find all | `=` `where` | | `where 3 = l` | `[i for i, x in enumerate(l) if x == "3]` | |
+| | find first | `?` | `index` | `l ? 3` | `l.index(3)` | |
+| &#x1F499; | find multiple | `?` | not supported | `l ? 3 7` | | |
+| &#x1F499; | find all occurrences | `=` `where` | | `where 3 = l` | `[i for i, x in enumerate(l) if x == "3]` | |
 | &#x1F499; | **unique values** | `distinct` <td rowspan=3> manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) </td> | `distinct l` | `list(set(l))` | 
 | &#x1F499; | **intersection** | `inter` | `l1 inter l2` | `list(set(l1) & set(l2))` or `set(l1).intersection(l2)` |
 | &#x1F499; | **union** | `union` | `l1 union l2`| `list(set(l1) \| set(l2))` or `set(l1).union(l2)` |
