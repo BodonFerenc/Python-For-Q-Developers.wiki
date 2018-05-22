@@ -21,8 +21,15 @@
 | &#x1F49B; | pop last element | not supported | `pop` | | `l.pop()` | |
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
 | &#x1F499; | remove multiple values | | `l1: l1 except l2` | `[e for e in l1 if e not in l2]` | | 
-| <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sort` </td> | `l: asc l` | `l.sort()` <td rowspan=2> Q does not support inplace sorting </td>
-| | `desc` | `l: desc l` | `l.sort(reverse=True)` | 
+
+# Operators
+| | command | Q | Python | Q example | Python example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
+| | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
+| <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
+| | `desc` | `desc l` | `sorted(l, reverse=True)` | |
+
+
 
 # Look up
 
