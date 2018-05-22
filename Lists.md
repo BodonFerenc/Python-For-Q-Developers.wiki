@@ -1,0 +1,36 @@
+# Creation
+
+| | command | Q | Python | Q example | Python example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
+| | creating **general list** | `( )` with separator `;` <td rowspan=2> `[ ]` with separator `,` </td> | `l: (3; 1.0;  "hello")` | `l = [3, 1.0, "hello"]` | |
+| &#x1F499; | creating **homogenious list** | whitespace is the separator | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
+| &#x1F49B; | list of a **single item** | keyword `enlist` | no special treatment | `enlist 3` | `[3]` | Need of using `enlist` is confusing |
+| | list of pairs from two lists | `,` `'` | `zip` | `l1 ,' l2` | `zip(l1, l2)` | |
+| | list of generated ints | `til` <td rowspan=3> `range` and `list` </td> | `til 3` | `list(range(3))` | |
+| &#x1F49B; | list of generated ints between | `til` `+` `-` | `3 + til 7-3` | `list(range(3,7))` | |
+| &#x1F49B; | list of generated ints with steps | `til` `+` `-` `*` `div` | `4 + 2 * til (10 - 4) div 2` | `list(range(4,10, 2))` |
+
+# Modification
+
+| | command | Q | Python | Q example | Python example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
+| | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
+| &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
+| &#x1F49B; | **insert into middle** | achieved by three operators: `#` `,` and `_` | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
+| &#x1F49B; | pop last element | not supported | `pop` | | `l.pop()` | |
+| &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
+| &#x1F499; | remove multiple values | | `l1: l1 except l2` | `[e for e in l1 if e not in l2]` | | 
+
+# Look up
+
+| | command | Q | Python | Q example | Python example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
+| | find first | `?` | `index` | `3 ? l` | `l.index(3)` | |
+| &#x1F499; | find all | `=` `where` | | `where 3 = l` | `[i for i, x in enumerate(l) if x == "3]` | |
+| &#x1F499; | **unique values** | `distinct` <td rowspan=3> manually convert to [set](https://docs.python.org/3/tutorial/datastructures.html#sets) </td> | `distinct l` | `list(set(l))` | 
+| &#x1F499; | **intersection** | `inter` | `l1 inter l2` | `list(set(l1) & set(l2))` or `set(l1).intersection(l2)` |
+| &#x1F499; | **union** | `union` | `l1 union l2`| `list(set(l1) \| set(l2))` or `set(l1).union(l2)` |
+| &#x1F499; | first/last element as monadic function | `first`/`last` | not supported | `first l` | | |
+| | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
+| &#x1F499; | **indexing by list** | same as index by number | workaround with for loop | l[0 3 9] | [l[i] for i in [0, 3, 9]]] | Q is more elegant and requires less typing. Class [array](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.array.html) in [Numpy](http://www.numpy.org/) also supports indexing by list |
+
