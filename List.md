@@ -20,7 +20,8 @@
 | &#x1F49B; | pop last element | not supported | `pop` | | `l.pop()` | |
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
 | &#x1F499; | remove multiple values | | `l1: l1 except l2` | `[e for e in l1 if e not in l2]` | | 
-| | sorting | `asc` `desc` | `sort` | `l: asc l` | `l.sort()` | Q does not support inplace sorting | 
+| <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sort` </td> | `l: asc l` | `l.sort()` <td rowspan=2> Q does not support inplace sorting </td>
+| | `desc` | `l: desc l` | `l.sort(reverse=True)` | 
 
 # Look up
 
