@@ -16,9 +16,9 @@
 | ---| --- | --- | --- | --- | --- | --- |
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
-| &#x1F49B; | **insert into middle** | achieved by three operators: `#` `,` and `_` | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
+| &#x1F49B; | **insert into middle** |  not supported, [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L16) exists | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
 | | delete all | `#` | `clear` | `l: 0#l` | `l.clear()` | |
-| &#x1F49B; | pop last element | not supported | `pop` | | `l.pop()` | |
+| &#x1F49B; | pop last element | not supported, [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L27) exists | `pop` | | `l.pop()` | |
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
 | &#x1F499; | remove multiple values | | `l1: l1 except l2` | `[e for e in l1 if e not in l2]` | | 
 
