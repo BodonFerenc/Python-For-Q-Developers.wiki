@@ -4,4 +4,6 @@ I call a homogeneous list as array, i.e. the type of each element is the same. I
 # Creation
 
 # Shape
+| | command | Q | Numpy | Q example | Numpy example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
 | | nr of dimension | not supported | `ndim` | | `a.ndim` | |
