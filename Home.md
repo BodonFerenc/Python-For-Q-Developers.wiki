@@ -37,9 +37,3 @@ Notation:
 | | **length of list/dictionary/table** | `count` | `len` | `count l` | `len(l)` | |
 | &#x1F499; | **applying monadic function on a list** | `each` | `map` | `f each l` | `map(f, l)` | You can omit keyword *each* in Q if `f` handles lists as input (most built in functions like `neg`, `log`, etc.) for example `log li` works fine. Python is not that flexible, try `math.log(li)` |
 
-## Tables
-| | command | Q | Python | Q example | Python example | comment |
-| --- | --- | --- | --- | --- | --- | --- |
-| | **first _n_ rows of a table** | `#` | `head` | `15#t` | `t.head(15)` | |
-| | **last _n_ rows of a table** | `#` | `tail` | `-3#t` | `t.tail(3)` | |
-| | **concating list of tables into one table** | `raze` | `pd.concat` | `raze lt` | `pd.concat(lt)`| |
