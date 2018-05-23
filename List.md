@@ -22,16 +22,7 @@
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
 | &#x1F499; | remove multiple values | | `l1: l1 except l2` | `[e for e in l1 if e not in l2]` | | 
 
-# Operators
-| | command | Q | Python | Q example | Python example | comment |
-| ---| --- | --- | --- | --- | --- | --- |
-| | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
-| <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
-| &#x1F499; | `desc` | `desc l` | `sorted(l, reverse=True)` | 
-| &#x1F499; | overwrite null only | `^` | not supported | `(1 2) ^ 0N 4` | |
-
-
-# Look up
+# Lookup
 
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
@@ -45,3 +36,12 @@
 | &#x1F499; | first/last element as monadic function | `first`/`last` | not supported | `first l` | | |
 | | **first/last _n_ rows** | `#` | `[:]` | `15#l` `-3#l` | `l[:15]` `l[-3:]` | |
 | &#x1F499; | **indexing by list** | same as index by number | workaround with for loop | l[0 3 9] | [l[i] for i in [0, 3, 9]]] | Q is more elegant and requires less typing. Class [array](https://docs.scipy.org/doc/numpy-1.14.0/reference/generated/numpy.array.html) in [Numpy](http://www.numpy.org/) also supports indexing by list |
+
+# Operators
+| | command | Q | Python | Q example | Python example | comment |
+| ---| --- | --- | --- | --- | --- | --- |
+| | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
+| <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
+| &#x1F499; | `desc` | `desc l` | `sorted(l, reverse=True)` | 
+| &#x1F499; | overwrite null only | `^` | not supported | `(1 2) ^ 0N 4` | |
+
