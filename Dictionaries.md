@@ -20,4 +20,4 @@
 # Operations
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| &#x1F499; | **sort dictionary by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc d` | `sorted(d.items(), key=operator.itemgetter(1))` | |
+| &#x1F499; | **sort by value ascendingly** | `asc` | `sorted`, package: [operator](https://docs.python.org/3/library/operator.html) | `asc d` | `sorted(d.items(), key=operator.itemgetter(1))` | |
