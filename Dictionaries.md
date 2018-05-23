@@ -12,6 +12,11 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | | removing an element | `delete` | `del | ``delete `a from `d`` | `del d["a"]` | |
 
+# Lookup
+| | command | Q | Python | Q example | Python example | comment |
+| --- | --- | --- | --- | --- | --- | --- |
+| | has given key | `in` `key` | `in` | `` `a in key m`` | `"a" in m` | |
+
 # Operations
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
