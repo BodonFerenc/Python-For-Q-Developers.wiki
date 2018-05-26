@@ -9,4 +9,4 @@
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | <td rowspan=2> sum of other colums specified by a list </td> <td rowspan=2> `update` `sum` </td> | sum | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
-| | sum | `update newCol: sum t l from t` | | |
+| | sum | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
