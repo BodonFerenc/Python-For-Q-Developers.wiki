@@ -8,4 +8,4 @@
 # New Columns
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| | sum of other colums specified by a list | `select` `sum` | | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` |
+| | sum of other colums specified by a list | `update` `sum` | | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` |
