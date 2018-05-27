@@ -21,7 +21,7 @@ Notation:
 | | **boolean constants** | `1b` `0b` | `True` `False` | | | |
 | | **generic null** | `::` | `None` | | | |
 | | **typed null** | ```0N, 0n, `, " "```, etc | not supported | | | |
-| | **inifit values** | | `math.inf` | | |
+| | **inifit values** | `0W, -0W, 0w`, etc. | `math.inf` | | |
 | &#x1F499;&#x1F499;  | **type symbol/category** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
 | &#x1F49B; | **complex number** | not supported | `j` | | `3 + 4j` | |
 
@@ -29,7 +29,7 @@ Notation:
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | &#x1F49B; | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
-| &#x1F49B; | **set** | not supported | `set` | | {2, 3 , 2 , 4} | | 
+| | **set** | not supported | `set` | | {2, 3 , 2 , 4} | Q's set functions e.g. `inter`, `distinct` serve set purpose | 
 | | **tables** | `([] )` | [DataFrame](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) in library [pandas](https://pandas.pydata.org/) | `([] col1: 1 2; col2: 3 4)` | `pd.DataFrame( {'col1': [1, 2], 'col2': [3, 4]})` | In Q data structure table is part of the language |
 | &#x1F49B; &#x1F49B; | **Class** | not supported | Class | | `class ClassName: ...` | |
 
