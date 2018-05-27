@@ -12,7 +12,8 @@
 | | **concating list of tables into one table** | `raze` | `pd.concat` | `raze lt` | `pd.concat(lt)`| |
 
 # New Columns
-| | command | Q | Python | Q example | Python example | comment |
+| | command | mode |Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| <td rowspan=2> sum of other colums specified by a list </td> <td rowspan=2> `update` `sum` </td> | sum | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
+| <td rowspan=3> sum of other colums specified by a list | as single column table | | | `([] newCold: sum each l#t)` `select newCol: sum each flip t l from t` | | |
+ </td> <td rowspan=2> `update` `sum` </td> | sum | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
 | &#x1F499; | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
