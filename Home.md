@@ -11,7 +11,7 @@ Notation:
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
-| &#x1F499;&#x1F499; &#x1F499;&#x1F499; | **typing**, **length of codes** | | | | |
+| &#x1F499;&#x1F499; | **typing**, **length of codes** | | | | |
 
 ## Data types
 | | command | Q | Python | Q example | Python example | comment |
@@ -19,7 +19,7 @@ Notation:
 | | **boolean constants** | `1b` `0b` | `True` `False` | | | |
 | | **null values** | `0N` `0n` `` ` `` | `None` | | | Q's null is typed |
 | | **inifit values** | | `math.inf` | | |
-| &#x1F499;&#x1F499; &#x1F499;&#x1F499; | **type symbol/category** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
+| &#x1F499;&#x1F499;  | **type symbol/category** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
 | &#x1F49B; | **complex number** | not supported | `j` | | `3 + 4j` | |
 
 ## Data Structures
