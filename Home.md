@@ -11,7 +11,7 @@ Notation:
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
-| &#x1F499;&#x1F499; | **typing**, **length of codes** | | | | |
+| &#x1F499;&#x1F499; | **typing**, **length of codes** | | | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})`| |
 
 ## Data types
 | | command | Q | Python | Q example | Python example | comment |
