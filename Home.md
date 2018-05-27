@@ -19,7 +19,7 @@ Notation:
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **boolean constants** | `1b` `0b` | `True` `False` | | | |
-| | **generic null** | `:: | `None` | | | |
+| | **generic null** | `::` | `None` | | | |
 | | **typed null** | ```0N, 0n, `, " ", etc```| not supported | | | |
 | | **inifit values** | | `math.inf` | | |
 | &#x1F499;&#x1F499;  | **type symbol/category** | `` ` `` | not supported | `` `foo`bar`` | | Python supports enum by class [Enum](https://docs.python.org/3/library/enum.html), but it there you need to provide the list of values during object creation. In Q symbol `` `foo`` is represented by an integer and all Q process contain a symbol map. This is a flexible, memory efficient and convenient feature |
