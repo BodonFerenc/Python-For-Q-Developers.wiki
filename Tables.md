@@ -18,8 +18,9 @@
 | | **concating list of tables into one table** | `raze` | `pd.concat` | `raze lt` | `pd.concat(lt)`| |
 
 # New Columns
-| | command | mode | Q | Python | Q example | Python example | comment |
-| --- | --- | --- | --- | --- | --- | --- | --- |
-| <td rowspan=3> sum of other colums specified by a list | as single column table | `([] )` `sum` | `sum` `to_frame` | `([] newCol: sum each l#t)` | `t[l].sum(axis=1).to_frame('newCol')` | |
-| | new column inplace <td rowspan=2> `update` `sum` </td> | `sum` | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
-| Q | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
+| | command | mode | Q | Python | Q example | Python example | 
+| --- | --- | --- | --- | --- | --- | --- | 
+| | conditional column selection | inplace | `select` `?` | `np.where` | ```select price: ?[side = `buy; bid; ask] from t``` | `t["price"]= np.where(t.side == "buy", t.ask, t.bid)` |
+| <td rowspan=3> sum of other colums specified by a list | as single column table | `([] )` `sum` | `sum` `to_frame` | `([] newCol: sum each l#t)` | `t[l].sum(axis=1).to_frame('newCol')` |
+| | new column inplace <td rowspan=2> `update` `sum` </td> | `sum` | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` |
+| Q | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` |
