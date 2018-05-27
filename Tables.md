@@ -1,7 +1,7 @@
 # Creation
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| &#x1F499; | multiplicator of eights | `([] )` `til` | `pd.DataFrame` `np.array` `range` | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})` | so much typing in Python |
+| Q | multiplicator of eights | `([] )` `til` | `pd.DataFrame` `np.array` `range` | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})` | so much typing in Python |
 
 # Overview of the table
 | | command | Q | Python | Q example | Python example | comment |
@@ -22,4 +22,4 @@
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | <td rowspan=3> sum of other colums specified by a list | as single column table | `([] )` `sum` | `sum` `to_frame` | `([] newCol: sum each l#t)` | `t[l].sum(axis=1).to_frame('newCol')` | |
 | | new column inplace <td rowspan=2> `update` `sum` </td> | `sum` | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
-| &#x1F499; | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
+| Q | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
