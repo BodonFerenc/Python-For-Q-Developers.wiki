@@ -6,7 +6,7 @@
 # Overview of the table
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| P | basic statistics of numeric columns | not supported | `describe` | | |
+| P | basic statistics of numeric columns | not supported | `describe` | | `t.describe()` | |
 | | type of columns | `meta` | `dytpes` | `meta t` | `t.dtypes` | |
 
 # Look up
