@@ -1,7 +1,7 @@
 # Creation
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| &#x1F499; | `([] )` `til` | `pd.DataFrame` `np.array` `range` | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(3))})` | so much typing in Python |
+| &#x1F499; | multiplicator of eights | `([] )` `til` | `pd.DataFrame` `np.array` `range` | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})` | so much typing in Python |
 
 # Look up
 | | command | Q | Python | Q example | Python example | comment |
