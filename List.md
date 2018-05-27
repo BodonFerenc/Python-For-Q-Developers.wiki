@@ -6,7 +6,7 @@
 | &#x1F499; | creating **homogenious list** | whitespace is the separator | `li: 3 1 2` | `li = [3, 1,  2]` | Q saves you some typing |
 | &#x1F49B; | list of a **single item** | keyword `enlist` | no special treatment | `enlist 3` | `[3]` | Need of using `enlist` is confusing |
 | | list of pairs from two lists | `,` `'` | `zip` | `l1 ,' l2` | `zip(l1, l2)` | |
-| | list of generated ints | `til` <td rowspan=3> `range` and `list` </td> | `til 3` | `list(range(3))` | |
+| &#x1F499 | list of generated ints | `til` <td rowspan=3> `range` and `list` </td> | `til 3` | `list(range(3))` | |
 | &#x1F49B; | list of generated ints between | not supported, [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L3) exists | `3 + til 7-3` | `list(range(3,7))` | |
 | &#x1F49B; | list of generated ints with steps | [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L9) exists | `4 + 2 * til (10 - 4) div 2` | `list(range(4,10, 2))` |
 
