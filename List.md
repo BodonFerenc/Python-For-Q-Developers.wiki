@@ -41,7 +41,7 @@
 | | command | Q | Python | Q example | Python example | comment |
 | ---| --- | --- | --- | --- | --- | --- |
 | | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
-| | lexicographical order | not supported | `<` | | `l1 < l2` | In Q operator `<` is reserved for elementwise comaprison |
+| | lexicographical order | not supported | `<` | | `l1 < l2` | In Q operator `<` is reserved for elementwise comparison |
 | <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
 | &#x1F499; | `desc` | `desc l` | `sorted(l, reverse=True)` | 
 | &#x1F499; | overwrite null only | `^` | not supported | `(1 2) ^ 0N 4` | |
