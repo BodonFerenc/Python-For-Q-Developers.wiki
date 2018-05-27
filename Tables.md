@@ -15,5 +15,5 @@
 | | command | mode | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | <td rowspan=3> sum of other colums specified by a list | as single column table | | | `([] newCold: sum each l#t)` | `t[l].sum(axis=1).to_frame('newCol')` | |
-| | new column inplace | `update` `sum` </td> | sum | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
+| | new column inplace <td rowspan=2> `update` `sum` </td> | sum | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` | |
 | &#x1F499; | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` | |
