@@ -3,6 +3,12 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | &#x1F499; | multiplicator of eights | `([] )` `til` | `pd.DataFrame` `np.array` `range` | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})` | so much typing in Python |
 
+# Overview of the table
+| | command | Q | Python | Q example | Python example | comment |
+| --- | --- | --- | --- | --- | --- | --- |
+| P | basic statistics of numeric columns | not supported | `describe` | | |
+| | type of columns | `meta` | `dytpes` | `meta t` | `t.dtypes` | |
+
 # Look up
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
