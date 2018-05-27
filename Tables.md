@@ -20,7 +20,8 @@
 # New Columns
 | | command | mode | Q | Python | Q example | Python example | 
 | --- | --- | --- | --- | --- | --- | --- | 
-| | conditional column selection | inplace | `select` `?` | `np.where` | ```select price: ?[side = `buy; bid; ask] from t``` | `t["price"]= np.where(t.side == "buy", t.ask, t.bid)` |
+| <td rowspan=2> conditional column selection | inplace <td rowspan=2>`select` `?` <td rowspan=2> `np.where` | ```t:select price: ?[side = `buy; bid; ask] from t``` | `t["price"]= np.where(t.side == "buy", t.ask, t.bid)` |
+| | as single column table | ```select price: ?[side = `buy; bid; ask] from t``` | `pd.DataFrame(np.where(t.e == "b", t.a, t.b), columns=["price"])` |
 | <td rowspan=3> sum of other colums specified by a list | as single column table | `([] )` `sum` | `sum` `to_frame` | `([] newCol: sum each l#t)` | `t[l].sum(axis=1).to_frame('newCol')` |
 | | new column inplace <td rowspan=2> `update` `sum` </td> | `sum` | `t: update newCol: sum t l from t` | `df['newCol'] = df[l].sum(axis=1)` |
 | Q | new column in a new table | `concat` `sum` `to_frame` | `update newCol: sum t l from t` | `pd.concat([df, df[l].sum(axis=1).to_frame('newCol')], axis=1)` |
