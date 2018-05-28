@@ -4,7 +4,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | | creating **dictionary** | `!` | `{ }` | ``d: `a`b`c!3 1 2`` | `d = {"a": 3, "b": 1, "c": 2}` | |
 | &#x1F49B; | dictionary of a **single item** | keyword `enlist` | no special treatment | ``enlist[`a]!enlist 3`` | `{"a":3}` | Need of using `enlist` is confusing |
-| &#x1F49B; | creating dictionary **from list of pairs** | | `dict` | | `dict([('a', 3), ('b', 1)])` | |
+| &#x1F49B; | creating dictionary **from list of pairs** | `.` `!` `flip` | `dict` | ``.[!; flip ((`a; 3); (`b;1)]`` | `dict([('a', 3), ('b', 1)])` | |
 | &#x1F499; | **from two lists** | `!` | `dict + zip` | `keyList!valueList` | `dict(zip(keyList, valueList))` | |
 
 # Modification
