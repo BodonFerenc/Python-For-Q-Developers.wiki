@@ -5,10 +5,10 @@ Q is an excellent programming languanguage that is widely used in the financial 
 Below tables contain [Python](https://www.python.org/) (including libraries [Numpy](http://www.numpy.org/) and [pandas](https://pandas.pydata.org/)) equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` in both Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
 
 
-## Basics
+## General
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
+| QQ | **speed** | | | | |
 | QQ | **typing**, **length of codes** | | | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})`| |
 
 ## Data types
@@ -32,6 +32,7 @@ Below tables contain [Python](https://www.python.org/) (including libraries [Num
 ## Operators
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
+| | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
 | | **comparison** | `=` | `==` | `3 = 5` | `3 == 5` | |
 | | **integer division** | `div` | `/` | `7 div 5` | `7 / 5` | |
 | | **length of list/dictionary/table** | `count` | `len` | `count l` | `len(l)` | |
