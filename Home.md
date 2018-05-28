@@ -10,6 +10,8 @@ Below tables contain [Python](https://www.python.org/) (including libraries [Num
 | --- | --- | --- | --- | --- | --- | --- |
 | QQ | **performance** | | | | |
 | QQ | **typing**, **length of codes** | | | `([] a: 8 * til 4)` | `pd.DataFrame({'a': 8 * np.array(range(4))})`| |
+| QQ | using [], (), {} | | | | |
+| P | learning curve | | | | |
 
 ## Data types
 | | command | Q | Python | Q example | Python example | comment |
