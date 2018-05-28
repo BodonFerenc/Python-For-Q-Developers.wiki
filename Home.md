@@ -27,8 +27,8 @@ Below tables contain [Python](https://www.python.org/) (including libraries [Num
 ## Data Structures
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
-| P | **tuples** | not supported | comma is the separator | | 3, 1.0, "hello" | |
-| | **set** | not supported | `set` | | {2, 3 , 2 , 4} | Q's set functions e.g. `inter`, `distinct` serve set purpose | 
+| P | **tuples** | not supported | comma is the separator | | `3, 1.0, "hello"` | |
+| | **set** | not supported | `set` | | `{2, 3 , 2 , 4}` | Q's set functions e.g. `inter`, `distinct` serve set purpose | 
 | | **tables** | `([] )` | [DataFrame](https://pandas.pydata.org/pandas-docs/stable/generated/pandas.DataFrame.html) in library [pandas](https://pandas.pydata.org/) | `([] col1: 1 2; col2: 3 4)` | `pd.DataFrame( {'col1': [1, 2], 'col2': [3, 4]})` | In Q data structure table is part of the language |
 | PP | **Class** | not supported | Class | | `class ClassName: ...` | |
 
