@@ -36,7 +36,8 @@ Below tables contain [Python](https://www.python.org/) (including libraries [Num
 | | command | Q | Python | Q example | Python example | comment |
 | --- | --- | --- | --- | --- | --- | --- |
 | | **assignment**| `:` | `=` | `a: 3` | `a= 3` | |
-| | **tuple unpacking** | not supported | supported | | x, y = 1, 2 | |
+| | **tuple unpacking** | not supported | supported | | `x, y = 1, 2` | |
+| | **variable assignment inside an expression** | supported | not supported | `z*2+ (z: 3), 4` | | |
 | | **comparison** | `=` | `==` | `3 = 5` | `3 == 5` | |
 | | **integer division** | `div` | `/` | `7 div 5` | `7 / 5` | |
 | | **length of list/dictionary/table** | `count` | `len` | `count l` | `len(l)` | |
