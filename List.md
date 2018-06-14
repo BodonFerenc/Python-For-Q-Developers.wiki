@@ -42,7 +42,8 @@
 | ---| --- | --- | --- | --- | --- | --- |
 | | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
 | | equivalence | `~` | `==` | `l1 ~ l2` | `l1 == l2` | |
-| | lexicographical comparison | `not` `first` `iasc` | `<=` | `not first iasc (l1; l2)` | `l1 < l2` | In Q operator `<` is reserved for elementwise comparison |
+| | lexicographical comparison | `not` `first` `iasc` | `<=` | `not first iasc (l1; l2)` | `l1 < l2` <td rowspan=2>In Q operators `<` and `*` is reserved for elementwise comparison </td>
+| | list repetition | `raze` `enlist` | `*` | `raze 3#enlist l` | `3*l` |
 | &#x1F499;&#x1F499; | elementwise operators | by design | not suported | | | |
 | <td rowspan=2> sorting </td> | `asc` <td rowspan=2> `sorted` </td> | `asc l` | `sorted(l)` <td rowspan=2> inplace sorting in only supported in Python by function `sort`
 | &#x1F499; | `desc` | `desc l` | `sorted(l, reverse=True)` | 
