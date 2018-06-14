@@ -39,7 +39,8 @@ Below tables contain [Python](https://www.python.org/) (including libraries [Num
 | | **tuple unpacking** | not supported | supported | | `x, y = 1, 2` | |
 | | **variable assignment inside an expression** | supported | not supported | `z*2+ (z: 3), 4` | | |
 | | **comparison** | `=` | `==` | `3 = 5` | `3 == 5` | |
-| | **integer division** | `div` | `/` | `7 div 5` | `7 / 5` | |
+| | **integer division** | `div` | `//` | `7 div 5` | `7 // 5` | |
+| | **non-integer division** | `%` | `/` | `10 % 3` | `10 / 3` | |
 | | **length of list/dictionary/table** | `count` | `len` | `count l` | `len(l)` | |
 | Q | **applying monadic function on a list** | `each` | `map` | `f each l` | `map(f, l)` | You can omit keyword *each* in Q if `f` handles lists as input (most built in functions like `neg`, `log`, etc.) for example `log li` works fine. Python is not that flexible, try `math.log(li)` |
 
