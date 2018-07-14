@@ -42,6 +42,7 @@
 | ---| --- | --- | --- | --- | --- | --- |
 | | concatenation | `,` | `+` | `l1, l2` | `l1 + l2` | |
 | | equivalence | `~` | `==` | `l1 ~ l2` | `l1 == l2` | |
+| | empty list check | `count` | not | `0 = count l` | `not l` | |
 | | lexicographical comparison | `not` `first` `iasc` | `<=` | `not first iasc (l1; l2)` | `l1 < l2` <td rowspan=2>In Q operators `<` and `*` is reserved for elementwise comparison </td>
 | | list repetition | `raze` `enlist` | `*` | `raze 3#enlist l` | `3*l` |
 | &#x1F499;&#x1F499; | elementwise operators | by design | not suported | | | |
