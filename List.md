@@ -17,6 +17,7 @@
 | | **append** | `,:` | `append` | `l,: 3` | `l.append(3)` | |
 | &#x1F499; | **extend** | `,:` | `extend` | `l1,: l2` | `l1.extend(l2)` | Q implements polymorphism better |
 | &#x1F49B; | **insert into middle** |  not supported, [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L16) exists | `insert` | `(i#l), x, i_l` | `l.insert(i, x)` |
+| | delete by index | `#` | `del` | `l: (3#l), 4_l` | `del l[3]` | |
 | | delete all | `#` | `clear` | `l: 0#l` | `l.clear()` | |
 | &#x1F49B; | pop last element | not supported, [workaround](https://github.com/BodonFerenc/Python-For-Q-Developers/blob/master/list.q#L27) exists | `pop` | | `l.pop()` | |
 | &#x1F49B; | remove value <td rowspan=2> `:` and `except` </td> | `remove` | `l: l except 3` | `l.remove(3)` | | 
