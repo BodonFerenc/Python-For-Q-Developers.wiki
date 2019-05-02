@@ -1,6 +1,6 @@
 # Welcome to the Python-For-Q-Developers wiki!
 
-Q is an excellent programming languanguage that is widely used in the financial industry. Take a look [here](https://github.com/gyorokpeter/public) to get a quick overview of the language.
+Q is an excellent programming language that is widely used in the financial industry. Take a look [here](https://github.com/gyorokpeter/public) to get a quick overview of the language.
 
 Below tables contain [Python](https://www.python.org/) (including libraries [Numpy](http://www.numpy.org/) and [pandas](https://pandas.pydata.org/)) equivalent of a [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)) command. If you don't find something then probably there is no syntactic difference, for example, indexing a list is `l[i]` in both Python and [Q](https://en.wikipedia.org/wiki/Q_(programming_language_from_Kx_Systems)).
 
